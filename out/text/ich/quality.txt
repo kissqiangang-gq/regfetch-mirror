@@ -1,5 +1,13 @@
-Home / Guidelines & Products
-Archives: Harmonised Guidelines
+• Home
+• /
+• Guidelines & Products
+ICH guidelines
+ICH develops harmonised guidelines to support the development, registration and post-market monitoring of safe, effective and high-quality medicines around the world.
+Find guidelines in the search box below, look for other ICH work products or read more about ICH guideline implementation and the harmonisation process .
+Looking for a specific category? Search for Quality , Safety , Efficacy or Multidisciplinary guidelines.
+Find all harmonised guidelines here .
+Find draft guidelines here .
+Advanced filter options
 Superseded
 Q1
 Q1 – Stability Testing of Drug Substances and Drug Products
@@ -13,100 +21,52 @@ Q1
 Q1 – Stability Testing of Drug Substances and Drug Products
 Read More
 Superseded
-M4E(R2)
-M4E – The Common Technical Document for the Registration of Pharmaceuticals for Human Use: Efficacy
+E24
+E24 – Natural History Studies and Patient Registries to Advance Rare Disease Drug Development
 Read More
 Harmonised
-M4E(R2)
-M4E – The Common Technical Document for the Registration of Pharmaceuticals for Human Use: Efficacy
+E24
+E24 – Natural History Studies and Patient Registries to Advance Rare Disease Drug Development
 Read More
 In Process
-M4E(R2)
-M4E – The Common Technical Document for the Registration of Pharmaceuticals for Human Use: Efficacy
-Read More
-Superseded
-M4S(R2)
-M4S – The Common Technical Document for the Registration of Pharmaceuticals for Human Use: Safety
-Read More
-Harmonised
-M4S(R2)
-M4S – The Common Technical Document for the Registration of Pharmaceuticals for Human Use: Safety
-Read More
-In Process
-M4S(R2)
-M4S – The Common Technical Document for the Registration of Pharmaceuticals for Human Use: Safety
-Read More
-Superseded
-M15
-M15 – General Principles for Model-Informed Drug Development
-Read More
-Harmonised
-M15
-M15 – General Principles for Model-Informed Drug Development
-Read More
-In Process
-M15
-M15 – General Principles for Model-Informed Drug Development
-Read More
-Superseded
-M4(R4)
-M4 – Organisation of the Common Technical Document for the Registration of Pharmaceuticals for Human Use
-Read More
-Harmonised
-M4(R4)
-M4 – Organisation of the Common Technical Document for the Registration of Pharmaceuticals for Human Use
-Read More
-In Process
-M4(R4)
-M4 – Organisation of the Common Technical Document for the Registration of Pharmaceuticals for Human Use
-Read More
-Superseded
-M4Q(R1)
-M4Q – The Common Technical Document for the Registration of Pharmaceuticals for Human Use: Quality
-Read More
-Harmonised
-M4Q(R1)
-M4Q – The Common Technical Document for the Registration of Pharmaceuticals for Human Use: Quality
-Read More
-In Process
-M4Q(R1)
-M4Q – The Common Technical Document for the Registration of Pharmaceuticals for Human Use: Quality
+E24
+E24 – Natural History Studies and Patient Registries to Advance Rare Disease Drug Development
 Read More
 Superseded
 M13B
-M13B – Bioequivalence for Immediate-Release Solid Oral Dosage Forms: Additional Strengths Biowaiver
+M13 – Bioequivalence for Immediate-Release Solid Oral Dosage Forms: Additional Strengths Biowaiver
 Read More
 Harmonised
 M13B
-M13B – Bioequivalence for Immediate-Release Solid Oral Dosage Forms: Additional Strengths Biowaiver
+M13 – Bioequivalence for Immediate-Release Solid Oral Dosage Forms: Additional Strengths Biowaiver
 Read More
 In Process
 M13B
-M13B – Bioequivalence for Immediate-Release Solid Oral Dosage Forms: Additional Strengths Biowaiver
+M13 – Bioequivalence for Immediate-Release Solid Oral Dosage Forms: Additional Strengths Biowaiver
 Read More
 Superseded
-M14
-M14 – General Principles on Plan, Design, Analysis, and Reporting of Non-Interventional Studies That Utilize Real-World Data for Safety Assessment of Medicines
+E14/S7B
+E14/S7B – Questions & Answers: Clinical and Nonclinical Evaluation of QT/QTc Interval Prolongation and Proarrhythmic Potential
 Read More
 Harmonised
-M14
-M14 – General Principles on Plan, Design, Analysis, and Reporting of Non-Interventional Studies That Utilize Real-World Data for Safety Assessment of Medicines
+E14/S7B
+E14/S7B – Questions & Answers: Clinical and Nonclinical Evaluation of QT/QTc Interval Prolongation and Proarrhythmic Potential
 Read More
 In Process
-M14
-M14 – General Principles on Plan, Design, Analysis, and Reporting of Non-Interventional Studies That Utilize Real-World Data for Safety Assessment of Medicines
+E14/S7B
+E14/S7B – Questions & Answers: Clinical and Nonclinical Evaluation of QT/QTc Interval Prolongation and Proarrhythmic Potential
 Read More
 Superseded
-M13A
-M13A – Bioequivalence for Immediate-Release Solid Oral Dosage Forms
+E6(R3) Annex 2
+E6 – Good Clinical Practice (GCP): Additional Considerations for Interventional Clinical Trials
 Read More
 Harmonised
-M13A
-M13A – Bioequivalence for Immediate-Release Solid Oral Dosage Forms
+E6(R3) Annex 2
+E6 – Good Clinical Practice (GCP): Additional Considerations for Interventional Clinical Trials
 Read More
 In Process
-M13A
-M13A – Bioequivalence for Immediate-Release Solid Oral Dosage Forms
+E6(R3) Annex 2
+E6 – Good Clinical Practice (GCP): Additional Considerations for Interventional Clinical Trials
 Read More
 Superseded
 M11
@@ -120,6 +80,52 @@ In Process
 M11
 M11 – Clinical electronic Structured Harmonised Protocol (CeSHarP)
 Read More
-End of content
-No more articles to load
-View more
+Superseded
+M8
+M8 – Electronic Common Technical Document (eCTD)
+Read More
+Harmonised
+M8
+M8 – Electronic Common Technical Document (eCTD)
+Read More
+In Process
+M8
+M8 – Electronic Common Technical Document (eCTD)
+Read More
+Superseded
+M4Q(R2)
+M4Q(R2) – Revision of M4Q(R1): The Common Technical Document for the Registration of Pharmaceuticals for Human Use: Quality
+Read More
+Harmonised
+M4Q(R2)
+M4Q(R2) – Revision of M4Q(R1): The Common Technical Document for the Registration of Pharmaceuticals for Human Use: Quality
+Read More
+In Process
+M4Q(R2)
+M4Q(R2) – Revision of M4Q(R1): The Common Technical Document for the Registration of Pharmaceuticals for Human Use: Quality
+Read More
+View all guidelines
+ICH guideline implementation
+Improving the quality, safety and efficacy of medicines worldwide
+At Step 5 of the ICH process, harmonised ICH guidelines are implemented by ICH Regulatory Members and Observers within their respective country/region.
+Learn more about the implementation status of each ICH harmonised guideline.
+Visit the implementation page
+ICH work products
+New topic proposals
+New topics for future harmonisation are proposed and discussed regularly.
+Visit page
+MedDRA
+A highly specific standardised medical terminology used for registration, reporting and safety monitoring of medical products.
+Visit page
+ESTRI
+Electronic Standards for the Transfer of Regulatory Information for secure transmission, standardised formats and interoperability.
+Visit page
+CTD
+The Common Technical Document, a standardised core dossier format for submitting information to regulators.
+Visit page
+Digital platform
+Technology Task Force, exploring the development of a digital platform to accelerate harmonisation.
+Visit page
+ICH guideline harmonisation process
+ICH guidelines are developed collaboratively and usually represent a scientific consensus. They are finalised following extensive public and regulatory consultation, approved by ICH’s regulatory members, and then adopted and implemented by regulatory authorities.
+Learn more
