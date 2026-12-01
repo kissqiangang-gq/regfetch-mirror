@@ -1,0 +1,52 @@
+name: fetch-regulators
+
+on:
+  schedule:
+    # 每天 21:17 UTC = 次日 05:17 北京时间
+    - cron: '17 21 * * *'
+  workflow_dispatch:
+    inputs:
+      only:
+        description: '只抓指定源，逗号分隔（如 tga,hc）；留空=全部'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch-regulators
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: 抓取
+        run: node fetch.mjs
+        env:
+          ONLY: ${{ inputs.only }}
+          FETCH_TIMEOUT_MS: '25000'
+
+      - name: 提交结果
+        run: |
+          git config user.name  "gxvera-regfetch-bot"
+          git config user.email "regfetch@users.noreply.github.com"
+          git add out
+          if git diff --cached --quiet; then
+            echo "本轮无变化，不提交"
+          else
+            git commit -m "fetch: $(date -u +%FT%TZ)"
+            git push
+          fi
+
+      - name: 运行摘要
+        if: always()
+        run: cat out/last-run.txt || true
