@@ -21,6 +21,7 @@ import argparse
 import base64
 import json
 import os
+import re
 import sys
 import tempfile
 import urllib.error
@@ -37,11 +38,17 @@ def log(m):
 
 
 def age_hours(iso):
-    try:
-        dt = datetime.fromisoformat(str(iso).replace("Z", "+00:00"))
-    except Exception:
+    """兼容 python 3.6（无 datetime.fromisoformat）：只读 YYYY-MM-DDTHH:MM:SS 前缀，按 UTC 处理。"""
+    s = str(iso or "").strip()
+    m = re.match(r"([0-9]{4})-([0-9]{2})-([0-9]{2})T([0-9]{2}):([0-9]{2}):([0-9]{2})", s)
+    if not m:
         return 9999.0
-    return (datetime.now(timezone.utc) - dt).total_seconds() / 3600.0
+    try:
+        dt = datetime(int(m.group(1)), int(m.group(2)), int(m.group(3)),
+                      int(m.group(4)), int(m.group(5)), int(m.group(6)))
+    except ValueError:
+        return 9999.0
+    return (datetime.utcnow() - dt).total_seconds() / 3600.0
 
 
 def fetch_gh(repo, ref):
@@ -89,7 +96,10 @@ def main():
     ap.add_argument("--repo", default=os.environ.get("REGFLOW_REPO", DEFAULT_REPO))
     ap.add_argument("--ref", default=os.environ.get("REGFLOW_REF", "main"))
     ap.add_argument("--dir", default=DEFAULT_DIR)
-    ap.add_argument("--from-gh", default="ich", help="从 GitHub runner 取的源 id，逗号分隔")
+    ap.add_argument("--from-gh", default="ich", help="无条件用 GitHub runner 结果覆盖的源 id，逗号分隔")
+    ap.add_argument("--fallback-gh", default="ema,who", help="本地失败时才用 GitHub 结果兜底的源 id")
+    ap.add_argument("--extra-cn", default="", help="家宽补抓片段路径（TGA/HC 只能从住宅 IP 抓）")
+    ap.add_argument("--extra-stale-hours", type=float, default=72.0)
     ap.add_argument("--out-file", default="")
     ap.add_argument("--stale-hours", type=float, default=36.0)
     args = ap.parse_args()
@@ -109,13 +119,27 @@ def main():
 
     out_file = args.out_file or os.path.join(args.dir, "latest.json")
     gh_ids = [x.strip().lower() for x in args.from_gh.split(",") if x.strip()]
+    fb_ids = [x.strip().lower() for x in args.fallback_gh.split(",") if x.strip()]
     rc = 0
-    merge_note = {"from_gh": [], "gh_sha": "", "gh_generated_at": ""}
+    merge_note = {"from_gh": [], "from_cn": [], "gh_sha": "", "gh_generated_at": "",
+                  "cn_generated_at": ""}
+    local_by_id = {s.get("id"): s for s in doc.get("sources", [])}
+
+    def take(src, via, note_key):
+        src = dict(src)
+        src["skipped"] = False
+        src["ok"] = True
+        src["via"] = via
+        sid = src.get("id")
+        doc["sources"] = [s for s in doc.get("sources", []) if s.get("id") != sid] + [src]
+        merge_note[note_key].append(sid)
+        okp = sum(1 for p in src.get("pages", []) if p.get("ok"))
+        log(f"用 {via} 结果覆盖 {sid}（{okp}/{len(src.get('pages', []))} 页）")
 
     try:
         gh, sha = fetch_gh(args.repo, args.ref)
     except urllib.error.HTTPError as e:
-        log(f"GitHub 取数失败 HTTP {e.code}，回退为本地结果（{','.join(gh_ids)} 将保持原状）")
+        log(f"GitHub 取数失败 HTTP {e.code}，回退为本地结果（无法从 GitHub 补源）")
         gh, sha = None, ""
         rc = 2
     except Exception as e:
@@ -140,16 +164,39 @@ def main():
             if not src.get("ok"):
                 log(f"GitHub 上的 {sid} 也没抓成，保留本地结果")
                 continue
-            src = dict(src)
-            src["skipped"] = False
-            src["ok"] = True
-            src["via"] = "github-runner"
-            doc["sources"] = [s for s in doc.get("sources", []) if s.get("id") != sid] + [src]
-            merge_note["from_gh"].append(sid)
-            okp = sum(1 for p in src.get("pages", []) if p.get("ok"))
-            log(f"用 GitHub 结果覆盖 {sid}（{okp}/{len(src.get('pages', []))} 页）")
-        order = {s.get("id"): i for i, s in enumerate(json.load(open(local_path, encoding="utf-8")).get("sources", []))}
-        doc["sources"].sort(key=lambda s: order.get(s.get("id"), 99))
+            take(src, "github-runner", "from_gh")
+        for sid in fb_ids:
+            src = by_id.get(sid)
+            if not src or not src.get("ok"):
+                continue
+            loc = local_by_id.get(sid) or {}
+            if loc.get("ok") and not loc.get("skipped"):
+                continue
+            take(src, "github-runner", "from_gh")
+
+    # 家宽补抓片段：只有阿里云/Azure/OVH 都抓不到的源（TGA、Health Canada）才走这条
+    if args.extra_cn:
+        try:
+            with open(args.extra_cn, "r", encoding="utf-8") as f:
+                cn = json.load(f)
+        except Exception as e:
+            log(f"家宽片段读取失败（{args.extra_cn}）：{e}")
+            rc = 3 if rc == 0 else rc
+            cn = None
+        if cn:
+            cna = age_hours(cn.get("generated_at", ""))
+            log(f"家宽片段 {cn.get('generated_at','')}（{cna:.1f} 小时前）")
+            merge_note["cn_generated_at"] = cn.get("generated_at", "")
+            if cna > args.extra_stale_hours:
+                log(f"家宽片段已过期 {cna:.1f}h > {args.extra_stale_hours}h，不采用（请在补抓电脑上重跑）")
+                rc = 3 if rc == 0 else rc
+            else:
+                for src in cn.get("sources", []):
+                    if src.get("ok"):
+                        take(src, "home-broadband", "from_cn")
+
+    order = {s.get("id"): i for i, s in enumerate(json.load(open(local_path, encoding="utf-8")).get("sources", []))}
+    doc["sources"].sort(key=lambda s: order.get(s.get("id"), 99))
 
     doc = recompute(doc)
     doc["merged_at"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -159,6 +206,7 @@ def main():
     line = (f"[merge] {doc['summary']['sources_ok']}/{doc['summary']['sources_total']} 源 "
             f"{doc['summary']['pages_ok']}/{doc['summary']['pages_total']} 页 "
             f"补自GitHub={','.join(merge_note['from_gh']) or '-'} "
+            f"补自家宽={','.join(merge_note['from_cn']) or '-'} "
             f"仍失败={','.join(doc['summary']['failed_sources']) or '-'}")
     log(line)
     if os.path.isdir(os.path.join(args.dir, "out")):
