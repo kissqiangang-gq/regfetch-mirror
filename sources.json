@@ -1,0 +1,260 @@
+{
+  "version": "1.0",
+  "generated": "2026-12-01",
+  "egress": "overseas-runner",
+  "note": "8 条停用源。大陆直连实测：EMA/MFDS/PMDA/WHO/PIC-S 可达，TGA/Health Canada/ICH 超时。全部改由境外 runner 统一抓取，服务器只拉清单。",
+  "sources": [
+    {
+      "id": "tga",
+      "name": "TGA",
+      "name_cn": "澳大利亚治疗用品管理局",
+      "country": "AU",
+      "regulator": "Therapeutic Goods Administration",
+      "home": "https://www.tga.gov.au/",
+      "blocked_from_cn": true,
+      "pages": [
+        {
+          "id": "home",
+          "url": "https://www.tga.gov.au/",
+          "kind": "index",
+          "min_bytes": 3000,
+          "min_text": 500
+        },
+        {
+          "id": "regulate",
+          "url": "https://www.tga.gov.au/how-we-regulate",
+          "kind": "guidance",
+          "min_bytes": 2000,
+          "min_text": 800
+        }
+      ],
+      "keywords": [
+        "therapeutic goods",
+        "guideline",
+        "regulation",
+        "medicine"
+      ]
+    },
+    {
+      "id": "hc",
+      "name": "Health Canada",
+      "name_cn": "加拿大卫生部",
+      "country": "CA",
+      "regulator": "Health Canada",
+      "home": "https://www.canada.ca/en/health-canada.html",
+      "blocked_from_cn": true,
+      "pages": [
+        {
+          "id": "home",
+          "url": "https://www.canada.ca/en/health-canada.html",
+          "kind": "index",
+          "min_bytes": 3000,
+          "min_text": 500
+        },
+        {
+          "id": "dhp",
+          "url": "https://www.canada.ca/en/health-canada/services/drugs-health-products.html",
+          "kind": "guidance",
+          "min_bytes": 3000,
+          "min_text": 800
+        }
+      ],
+      "keywords": [
+        "drug",
+        "guidance",
+        "regulations",
+        "health product"
+      ]
+    },
+    {
+      "id": "ich",
+      "name": "ICH",
+      "name_cn": "人用药品技术要求国际协调理事会",
+      "country": "INTL",
+      "regulator": "International Council for Harmonisation",
+      "home": "https://www.ich.org/",
+      "blocked_from_cn": true,
+      "pages": [
+        {
+          "id": "home",
+          "url": "https://www.ich.org/",
+          "kind": "index",
+          "min_bytes": 2000,
+          "min_text": 500
+        },
+        {
+          "id": "quality",
+          "url": "https://www.ich.org/page/quality-guidelines",
+          "kind": "guideline",
+          "min_bytes": 2000,
+          "min_text": 800
+        }
+      ],
+      "keywords": [
+        "guideline",
+        "harmonisation",
+        "quality",
+        "efficacy",
+        "safety"
+      ]
+    },
+    {
+      "id": "pmda",
+      "name": "PMDA",
+      "name_cn": "日本药品医疗器械综合机构",
+      "country": "JP",
+      "regulator": "Pharmaceuticals and Medical Devices Agency",
+      "home": "https://www.pmda.go.jp/english/index.html",
+      "blocked_from_cn": false,
+      "slow_from_cn": true,
+      "pages": [
+        {
+          "id": "home",
+          "url": "https://www.pmda.go.jp/english/index.html",
+          "kind": "index",
+          "min_bytes": 2000,
+          "min_text": 500
+        },
+        {
+          "id": "review",
+          "url": "https://www.pmda.go.jp/english/review-services/index.html",
+          "kind": "guidance",
+          "min_bytes": 2000,
+          "min_text": 800
+        }
+      ],
+      "keywords": [
+        "review",
+        "approval",
+        "guideline",
+        "medical device"
+      ]
+    },
+    {
+      "id": "ema",
+      "name": "EMA",
+      "name_cn": "欧洲药品管理局",
+      "country": "EU",
+      "regulator": "European Medicines Agency",
+      "home": "https://www.ema.europa.eu/en/medicines",
+      "blocked_from_cn": false,
+      "no_official_abstract": true,
+      "pages": [
+        {
+          "id": "medicines",
+          "url": "https://www.ema.europa.eu/en/medicines",
+          "kind": "index",
+          "min_bytes": 5000,
+          "min_text": 500
+        },
+        {
+          "id": "authorisation",
+          "url": "https://www.ema.europa.eu/en/human-regulatory-overview/marketing-authorisation",
+          "kind": "guidance",
+          "min_bytes": 3000,
+          "min_text": 800
+        }
+      ],
+      "keywords": [
+        "assessment report",
+        "authorisation",
+        "EPAR",
+        "guideline"
+      ]
+    },
+    {
+      "id": "mfds",
+      "name": "MFDS",
+      "name_cn": "韩国食品医药品安全处",
+      "country": "KR",
+      "regulator": "Ministry of Food and Drug Safety",
+      "home": "https://www.mfds.go.kr/eng/index.do",
+      "blocked_from_cn": false,
+      "no_official_abstract": true,
+      "pages": [
+        {
+          "id": "home",
+          "url": "https://www.mfds.go.kr/eng/index.do",
+          "kind": "index",
+          "min_bytes": 2000,
+          "min_text": 500
+        },
+        {
+          "id": "board",
+          "url": "https://www.mfds.go.kr/eng/brd/m_15/list.do",
+          "kind": "updates",
+          "min_bytes": 2000,
+          "min_text": 500
+        }
+      ],
+      "keywords": [
+        "approval",
+        "regulation",
+        "safety",
+        "drug"
+      ]
+    },
+    {
+      "id": "who",
+      "name": "WHO",
+      "name_cn": "世界卫生组织",
+      "country": "INTL",
+      "regulator": "World Health Organization",
+      "home": "https://www.who.int/teams/health-product-policy-and-standards",
+      "blocked_from_cn": false,
+      "pages": [
+        {
+          "id": "hpps",
+          "url": "https://www.who.int/teams/health-product-policy-and-standards",
+          "kind": "index",
+          "min_bytes": 3000,
+          "min_text": 500
+        },
+        {
+          "id": "medicines",
+          "url": "https://www.who.int/health-topics/medicines",
+          "kind": "guidance",
+          "min_bytes": 2000,
+          "min_text": 800
+        }
+      ],
+      "keywords": [
+        "norm",
+        "standard",
+        "prequalification",
+        "essential medicines"
+      ]
+    },
+    {
+      "id": "pics",
+      "name": "PIC/S",
+      "name_cn": "药品检查合作计划",
+      "country": "INTL",
+      "regulator": "Pharmaceutical Inspection Co-operation Scheme",
+      "home": "https://www.picscheme.org/",
+      "blocked_from_cn": false,
+      "pages": [
+        {
+          "id": "home",
+          "url": "https://www.picscheme.org/",
+          "kind": "index",
+          "min_bytes": 2000,
+          "min_text": 500
+        },
+        {
+          "id": "publications",
+          "url": "https://www.picscheme.org/en/publications",
+          "kind": "guideline",
+          "min_bytes": 2000,
+          "min_text": 800
+        }
+      ],
+      "keywords": [
+        "GMP",
+        "guide",
+        "inspection",
+        "annex"
+      ]
+    }
+  ]
+}
