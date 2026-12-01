@@ -26,7 +26,7 @@ import urllib.error
 import urllib.request
 from datetime import datetime, timezone
 
-DEFAULT_REPO = "__OWNER__/__REPO__"
+DEFAULT_REPO = "kissqiangang-gq/regfetch-mirror"
 DEFAULT_DIR = "/root/gxvera-regfetch"
 TOKEN_FILE = "/root/.gxvera-regfetch.token"
 UA = "GxVera-RegFetch-Puller/1.0"
