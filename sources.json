@@ -21,8 +21,8 @@
           "min_text": 500
         },
         {
-          "id": "regulate",
-          "url": "https://www.tga.gov.au/how-we-regulate",
+          "id": "products",
+          "url": "https://www.tga.gov.au/products",
           "kind": "guidance",
           "min_bytes": 2000,
           "min_text": 800
