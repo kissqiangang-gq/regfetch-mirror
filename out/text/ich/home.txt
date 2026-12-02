@@ -22,6 +22,14 @@ The International Council for Harmonisation (ICH) has published the new ICH Q1 G
 Read More
 •
 News
+•
+Press Releases
+19 November 2026
+Key Outcomes of ICH 53 Assembly in Prague
+The Assembly of the International Council for Harmonisation of Technical Requirements for Pharmaceuticals for Human Use (ICH) met on 17-18 November 2026 in Prague, Czechia for its biannual meeting. The ICH Assembly meeting was preceded by meetings of the ICH Management Committee and the MedDRA Steering Committee on 15-16 November 2026. In parallel, 12 ICH Expert Working Groups met for face-to-face working sessions.
+Read More
+•
+News
 6 October 2026
 ICH Training Library Sees Addition of New Materials Covering 11 Harmonised Guidelines
 ICH has recently published newly developed training materials for four ICH harmonised guidelines, a two-guideline Q&A, and the principles and concepts governing a group of five ICH Quality Guidelines.
@@ -43,11 +51,5 @@ News
 1 September 2026
 MedDRA Version 29.1 Released in English
 MedDRA Version 29.1 was released today in English. All 26 language translations will be available on 15 September 2026.
-Read More
-•
-News
-30 July 2026
-Updated Support Package Published for ICH M8: Electronic Common Technical Document (eCTD)
-The ICH M8: Electronic Common Technical Document (eCTD) Implementation Working Group has issued updates to multiple support materials for eCTD v4.0: the Implementation Guide Package, the Controlled Vocabulary Package and the Q&A document.
 Read More
 View all news
