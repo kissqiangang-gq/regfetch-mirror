@@ -1,4 +1,235 @@
 Skip to main content
+Regions
+World Health Organization
+•
+Africa
+•
+Americas
+•
+Eastern Mediterranean
+•
+Europe
+•
+South-East Asia
+•
+Western Pacific
+English
+Cancel
+Menu
+Health topics
+Countries
+Newsroom
+Emergencies
+Data
+About WHO
+Cancel
+English
+All topics
+•
+Fact sheets
+•
+Questions and answers
+Resources
+•
+Multimedia
+•
+Podcasts
+•
+Publications
+•
+Tools and toolkits
+All countries
+• A
+• B
+• C
+• D
+• E
+• F
+• G
+• H
+• I
+• J
+• K
+• L
+• M
+• N
+• O
+• P
+• Q
+• R
+• S
+• T
+• U
+• V
+• W
+• X
+• Y
+• Z
+Regions
+•
+Africa
+•
+Americas
+•
+Europe
+•
+Eastern Mediterranean
+•
+South-East Asia
+•
+Western Pacific
+WHO in countries
+•
+Data by country
+•
+Country presence
+•
+Country cooperation strategies
+•
+Country office profiles
+•
+Strengthening country offices
+All news
+•
+News releases
+•
+Statements
+•
+Campaigns
+•
+Events
+•
+Feature stories
+•
+Speeches
+•
+Photo library
+Focus on
+•
+Cholera upsurge
+•
+Ebola disease
+•
+Israel and occupied Palestinian territory
+•
+Middle East
+•
+Sudan
+•
+Ukraine
+Latest
+•
+Disease Outbreak News
+•
+Situation reports
+•
+Rapid risk assessments
+•
+Weekly Epidemiological Record
+WHO in emergencies
+•
+Surveillance
+•
+Alert and response
+•
+Operations
+•
+Research
+•
+Funding
+•
+Partners
+•
+Health emergency appeals
+•
+International Health Regulations
+•
+Independent Oversight and Advisory Committee
+Data at WHO
+•
+Data hub
+•
+Global Health Estimates
+•
+Health inequality
+•
+Global Health Observatory
+Dashboards
+•
+Triple Billion Progress
+•
+Health Inequality Monitor
+•
+Delivery for impact
+•
+COVID-19 dashboard
+Data collection
+•
+Classifications
+•
+SCORE
+•
+Surveys
+•
+Civil registration and vital statistics
+•
+Routine health information systems
+•
+Harmonized health facility assessment
+•
+GIS centre for health
+Reports
+•
+World Health Statistics
+•
+UHC global monitoring report
+About us
+•
+Who we are
+•
+Partnerships
+•
+Committees and advisory groups
+•
+Collaborating centres
+•
+Technical teams
+•
+Organizational structure
+Our work
+•
+Activities
+•
+Initiatives
+•
+General Programme of Work
+•
+WHO Academy
+Funding
+•
+Investment in WHO
+•
+WHO Foundation
+Accountability
+•
+External audit
+•
+Financial statements
+•
+Internal audit and investigations
+•
+Programme Budget
+•
+Results reports
+Governance
+•
+Governing bodies
+•
+World Health Assembly
+•
+Executive Board
+•
+Member States Portal
 •
 Global
 •
@@ -324,6 +555,9 @@ Biomanufacturing workforce training initiative
 Learn more
 News
 All →
+3 December 2026
+Departmental update
+WHO, WIPO, WTO Symposium explores enabling ecosystems for local and regional manufacturing of health technologies
 23 November 2026
 Departmental update
 WHO and China’s National Institutes for Drug Control sign agreement to strengthen access to quality-assured in vitro diagnostics
@@ -339,9 +573,6 @@ WHO and partners strengthen global commitment to sustainable local manufacturing
 8 July 2026
 News release
 Invitation: public review of the draft global strategy on donation and transplantation
-30 June 2026
-Departmental update
-Countries pave the way for stronger local production and health sovereignty
 Events
 All →
 84th INN Consultation
@@ -472,11 +703,11 @@ Main outcomes of the 83rd meeting of the WHO Expert Committee on Biological Stan
 Main outcomes of the 83rd meeting of the WHO Expert Committee on Biological Standardization held from 12 to 15 October 2026
 Main outcomes of the 83rd meeting of the WHO Expert Committee on Biological Standardization held from 12 to 15 October 2026
 17 October 2026
-Turkey: Ödenecek İlaçlar Listesinde Yapılan Düzenlemeler 2026 (Turkish)
-Turkey: Ödenecek İlaçlar Listesinde Yapılan Düzenlemeler 2026 (Turkish)
+Greece: Θετική Λίστα 2024 (Greek)
+Greece: Θετική Λίστα 2024 (Greek)
 17 October 2026
-Greece: Θετική Λίστα 2024 (Greek)
-Greece: Θετική Λίστα 2024 (Greek)
+Turkey: Ödenecek İlaçlar Listesinde Yapılan Düzenlemeler 2026 (Turkish)
+Turkey: Ödenecek İlaçlar Listesinde Yapılan Düzenlemeler 2026 (Turkish)
 17 October 2026
 Romania: CNAS liste medicamente 2026 (Romanian)
 Romania: CNAS liste medicamente 2026 (Romanian)
@@ -533,44 +764,26 @@ Related Team
 Regulation and Prequalification
 •
 Regions
-•
-Africa
-•
-Americas
-•
-Eastern Mediterranean
-•
-Europe
-•
-South-East Asia
-•
-Western Pacific
+• Africa
+• Americas
+• Eastern Mediterranean
+• Europe
+• South-East Asia
+• Western Pacific
 •
 Policies
-•
-Cybersecurity
-•
-Ethics
-•
-Information disclosure
-•
-Permissions and licensing
-•
-Preventing sexual exploitation
-•
-Terms of use
+• Cybersecurity
+• Ethics
+• Information disclosure
+• Permissions and licensing
+• Preventing sexual exploitation
+• Copyright notice
 •
 About us
-•
-Careers
-•
-Frequently asked questions
-•
-Library
-•
-Procurement
-•
-Publications
+• Careers
+• Frequently asked questions
+• Library
+• Procurement
 •
 Contact us
 Newsletters
