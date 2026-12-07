@@ -222,6 +222,21 @@ Services for HealthEffects
 RS / Standard Development / JP
 International Activities
 •
+December 7, 2026
+Safety
+New
+Revisions of PRECAUTIONS: Midazolam(injectios),etc.posted
+•
+December 7, 2026
+Safety
+New
+PMDA Risk Communications: Olmesartan medoxomil,etc. posted
+•
+December 7, 2026
+Review
+New
+SaMD page updated (consultation schedule updated)
+•
 December 4, 2026
 Review
 New
@@ -239,13 +254,13 @@ PMDA-ATC Training Materials have been updated
 •
 November 30, 2026
 Int
-New
 "Summary of Discussion" for PMDA-ATC GMP Inspection Seminar 2026 has been posted
-•
-November 24, 2026
-Review
-SaMD page updated (English translation of training materials published)
 Back number
+•
+December 7, 2026
+Devices
+New
+SaMD page updated (consultation schedule updated)
 •
 December 4, 2026
 Drug
@@ -255,12 +270,19 @@ The information of New Drug Review with Electronic Data updated
 December 4, 2026
 New
 Considerations for the Development of Drugs for Resistant Hypertension (Early Consideration) posted.
-•
-November 24, 2026
-Devices
-SaMD page updated (English translation of training materials published)
 Back number
-Currently, there is no applicable information.
+•
+December 7, 2026
+Drug
+IVD
+New
+Revisions of PRECAUTIONS: Midazolam(injectios),etc.posted
+•
+December 7, 2026
+Drug
+IVD
+New
+PMDA Risk Communications: Olmesartan medoxomil,etc. posted
 Back number
 Currently, there is no applicable information.
 Back number
@@ -275,7 +297,6 @@ PMDA-ATC Training Materials have been updated
 November 30, 2026
 Drug
 Devices
-New
 "Summary of Discussion" for PMDA-ATC GMP Inspection Seminar 2026 has been posted
 Back number
 Services of PMDA
