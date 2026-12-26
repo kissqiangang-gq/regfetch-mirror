@@ -1,1 +1,1 @@
-[2026-12-25T21:49:52.773Z] sources 5/8 pages 9/16 changed=1 new=0 FAILED=tga,hc,mfds
+[2026-12-26T21:47:51.911Z] sources 5/8 pages 9/16 changed=1 new=0 FAILED=tga,hc,mfds
